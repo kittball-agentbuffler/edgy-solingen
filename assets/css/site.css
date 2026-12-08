@@ -191,6 +191,8 @@ strong{font-weight:700}
 }
 
 /* 03 Morgen: gelbgrünes Paneel, abgeschrägte Ecken (Diagonale aus dem Blitz) */
+.wer{padding-bottom:104px;display:flex;flex-direction:column;gap:28px}
+.wer__satz{font-size:19px;line-height:1.5;max-width:44ch;color:var(--text2)}
 .morgen{padding-bottom:104px}
 .paneel{background:var(--gg);color:var(--schwarz);padding:40px 22px 36px;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 36px,100% 100%,36px 100%,0 calc(100% - 36px))}
 .paneel__kopf{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
